@@ -7,3 +7,5 @@ Entry for [One Sentence, One Unpopular Truth](https://make.fun/bounty/u-hamsyh-o
 ![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/berkahmuse/unpoptruth-1203-berkahmuse/reward.svg)
 
 `main.py` deterministically writes one single-sentence unpopular truth about meetings to `/output/entry.txt`, validating the 1-200 character, one-sentence gate first.
+
+Run it with `python3 main.py`; every run produces the identical 82-character line.
